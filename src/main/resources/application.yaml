@@ -1,0 +1,22 @@
+spring:
+  application:
+    name: ms-courier
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/ms-courier
+    username: postgres
+    password: postgresql
+
+
+
+  liquibase:
+    change-log: classpath:liquibase/changelog-master.yml
+
+  rabbitmq:
+    host: localhost
+    port: 5672
+    username: guest
+    password: guest
+
+server:
+  port: 5050
